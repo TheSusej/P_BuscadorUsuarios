@@ -1,6 +1,8 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import { useState } from 'react';
+import CONFIG from './config/config';
+import {mock1} from './constants/users';
+import Header from './Header';
+import Resultados from './Resultados';
 import './App.css'
 
 function App() {
